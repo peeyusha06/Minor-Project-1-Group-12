@@ -68,3 +68,7 @@ All datasets are included in `05 Code/data/raw/` except the IMD gridded rainfall
 | geoBoundaries India ADM2 and ADM3 | https://www.geoboundaries.org (release 9469f09 on GitHub: https://github.com/wmgeolab/geoBoundaries) |
 | Drought declarations (GRs) 2018, 2023, 2026 | Government of Maharashtra GR portal: https://gr.maharashtra.gov.in (exact GR links in `source_manifest.csv`) |
 | IMD district rainfall distribution, 2026 | https://mausam.imd.gov.in/Rainfall/DISTRICT_RAINFALL_DISTRIBUTION_COUNTRY_INDIA_cd.pdf |
+
+## Licence
+
+The code written for this project is released under the [MIT Licence](LICENSE). The third-party datasets in `05 Code/data/raw/` are included only to make the analysis reproducible; they remain under the terms of their original providers listed in the table above.
