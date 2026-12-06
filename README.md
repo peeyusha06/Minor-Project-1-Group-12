@@ -59,8 +59,8 @@ All datasets are included in `05 Code/data/raw/` except the IMD gridded rainfall
 | IMD 0.25° gridded daily rainfall, 1950 to 2025 (**not included**, download from the link) | India Meteorological Department, Pune: https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html (file list and checksums in `05 Code/data/raw/rainfall/imd_gridded_0p25_netcdf/README.md`) |
 | Relative Oceanic Niño Index (RONI) | NOAA Climate Prediction Center: https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt |
 | Oceanic Niño Index (ONI) | NOAA Climate Prediction Center: https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt |
-| Census 2011 Primary Census Abstract | Office of the Registrar General and Census Commissioner, India: https://censusindia.gov.in |
-| Census 2011 District Census Handbook, Village Directory, Maharashtra | https://censusindia.gov.in/nada/index.php/catalog/830 |
+| Census 2011 Primary Census Abstract | Office of the Registrar General and Census Commissioner, India: https://censusindia.mha.gov.in |
+| Census 2011 District Census Handbook, Village Directory, Maharashtra | https://censusindia.mha.gov.in/nada/index.php/catalog/830/download/36190 |
 | Agriculture Census 2010-11, Maharashtra State Report | Commissionerate of Agriculture, Maharashtra: https://krishi.maharashtra.gov.in/Site/Upload/Pdf/Publications/Argi.pdf |
 | ICRISAT District Level Database | http://data.icrisat.org/dld/src/about-dld.html |
 | Survey of India administrative boundaries, Maharashtra (OVSF/1M/8) | https://onlinemaps.surveyofindia.gov.in/Digital_Product_Show.aspx |
