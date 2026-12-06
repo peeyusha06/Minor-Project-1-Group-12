@@ -71,4 +71,4 @@ All datasets are included in `05 Code/data/raw/` except the IMD gridded rainfall
 
 ## Licence
 
-The code written for this project is released under the [MIT Licence](LICENSE). The third-party datasets in `05 Code/data/raw/` are included only to make the analysis reproducible; they remain under the terms of their original providers listed in the table above.
+The code written for this project is released under the [MIT Licence](LICENSE). The third-party datasets in `05 Code/data/raw/` are included only to make the analysis reproducible; they remain under the terms of their original providers listed in the table above. The Survey of India boundary file is a free download from the Survey of India Online Maps Portal; the Government of India Guidelines for acquiring and producing Geospatial Data (https://onlinemaps.surveyofindia.gov.in/GeospatialGuidelines.aspx) allow such data to be shared and published without a licence.
